@@ -710,7 +710,7 @@ Cette activité correspond à une première exploration des échantillons. Elle 
 
 ### 13.1 Architecture générale du laboratoire
 
-[Consulter le schéma d'architecture du laboratoire T-Pot](../../../assets/honeypot-analysis/architecture-tpot.md)
+[Consulter le schéma d'architecture du laboratoire T-Pot](../../assets/honeypot-analysis/architecture-tpot.md)
 
 Le schéma ci-dessous représente l'architecture technique reconstituée du laboratoire de collecte.
 
