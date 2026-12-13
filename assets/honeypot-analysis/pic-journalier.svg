@@ -1,0 +1,38 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">Pic journalier d'événements observé</title>
+  <desc id="desc">Mise en évidence d'un pic journalier d'environ 120 000 événements, sans reconstitution d'une série temporelle.</desc>
+
+  <rect width="1000" height="520" rx="24" fill="#101B2D"/>
+
+  <text x="60" y="70" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="30" font-weight="700">
+    Activité journalière observée
+  </text>
+  <text x="60" y="108" fill="#AFC0D4" font-family="Arial, sans-serif" font-size="17">
+    Pic maximal rapporté pendant l'expérimentation
+  </text>
+
+  <rect x="60" y="155" width="880" height="250" rx="18" fill="#23364F" stroke="#3B526E"/>
+
+  <text x="100" y="215" fill="#AFC0D4" font-family="Arial, sans-serif" font-size="18">
+    Pic journalier
+  </text>
+
+  <text x="100" y="300" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="76" font-weight="700">
+    ≈ 120 000
+  </text>
+
+  <text x="105" y="345" fill="#34D399" font-family="Arial, sans-serif" font-size="22">
+    événements / jour
+  </text>
+
+  <rect x="100" y="370" width="760" height="8" rx="4" fill="#3B526E"/>
+  <rect x="100" y="370" width="760" height="8" rx="4" fill="#38BDF8"/>
+
+  <text x="60" y="455" fill="#AFC0D4" font-family="Arial, sans-serif" font-size="15">
+    Indicateur ponctuel rapporté dans les résultats du projet académique.
+  </text>
+  <text x="60" y="480" fill="#AFC0D4" font-family="Arial, sans-serif" font-size="15">
+    Cette illustration ne représente pas une série temporelle historique.
+  </text>
+</svg>
