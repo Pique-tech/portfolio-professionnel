@@ -491,6 +491,12 @@ L'exploitation des données exportées depuis Kibana a permis d'observer l'évol
 
 Un pic journalier d'environ 120 000 événements a notamment été relevé.
 
+#### Illustration du pic journalier
+
+![Pic journalier d'événements observé](../../assets/honeypot-analysis/pic-journalier.svg)
+
+*Représentation illustrative du pic journalier rapporté. Cette image ne constitue pas une courbe chronologique reconstruite à partir des données originales.*
+
 Cette observation met en évidence des variations importantes du volume d'activité au cours du temps. Elle permet également d'illustrer l'intérêt de la supervision temporelle pour identifier les périodes de forte sollicitation de l'infrastructure.
 
 ### 9.4 Analyse géographique
