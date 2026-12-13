@@ -515,6 +515,14 @@ L'expérience a permis de mettre en évidence plusieurs éléments :
 
 Ces observations illustrent l'intérêt des honeypots comme outils de collecte et d'étude des comportements associés aux activités malveillantes sur les réseaux.
 
+### 9.6 Synthèse visuelle des résultats
+
+L'infographie suivante présente les principaux indicateurs issus de l'expérimentation.
+
+![Résultats de l'expérimentation T-Pot](../../assets/honeypot-analysis/resultats-tpot.svg)
+
+*Infographie reconstituée à partir des résultats rapportés dans le projet académique. Les valeurs sont présentées comme des indicateurs distincts et ne constituent pas une comparaison entre unités différentes.*
+
 
 
 ## 10. Limites techniques et difficultés rencontrées
