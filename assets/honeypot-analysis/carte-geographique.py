@@ -8,7 +8,7 @@ import folium
 carte = folium.Map(
     location=[20, 0],
     zoom_start=2,
-    tiles="OpenStreetMap dark_matter"
+    tiles="OpenStreetMap"
 )
 
 zones_illustratives = [
