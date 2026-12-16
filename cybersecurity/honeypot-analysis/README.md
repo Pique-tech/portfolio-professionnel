@@ -1,5 +1,21 @@
 # Analyse des menaces avec T-Pot Honeypot
 
+## Sommaire
+
+1. [Présentation du projet](#1-présentation-du-projet)
+2. [Objectifs techniques](#2-objectifs-techniques)
+3. [Architecture technique](#3-architecture-technique)
+4. [Installation et déploiement](#4-installation-et-déploiement)
+5. [Honeypots déployés et activités observées](#5-honeypots-déployés-et-activités-observées)
+6. [Centralisation et supervision des événements](#6-centralisation-et-supervision-des-événements)
+7. [Analyse et visualisation des données avec Python](#7-analyse-et-visualisation-des-données-avec-python)
+8. [Analyse préliminaire des échantillons avec VirusTotal](#8-analyse-préliminaire-des-échantillons-avec-virustotal)
+9. [Résultats et observations](#9-résultats-et-observations)
+10. [Limites techniques et difficultés rencontrées](#10-limites-techniques-et-difficultés-rencontrées)
+11. [Améliorations possibles et pistes d'évolution](#11-améliorations-possibles-et-pistes-dévolution)
+12. [Compétences techniques mobilisées](#12-compétences-techniques-mobilisées)
+13. [Démonstration et éléments visuels](#13-démonstration-et-éléments-visuels)
+
 ## 1. Présentation du projet
 
 Ce projet consiste à déployer et exploiter une infrastructure de honeypots basée sur **T-Pot 24.04**, dans le but d'observer, de collecter et d'analyser des activités potentiellement malveillantes provenant de réseaux externes.
