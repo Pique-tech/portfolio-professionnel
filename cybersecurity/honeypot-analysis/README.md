@@ -545,6 +545,21 @@ L'infographie suivante présente les principaux indicateurs issus de l'expérime
 
 *Infographie reconstituée à partir des résultats rapportés dans le projet académique. Les valeurs sont présentées comme des indicateurs distincts et ne constituent pas une comparaison entre unités différentes.*
 
+### 9.7. Interprétation générale des résultats
+
+Les données collectées mettent en évidence une activité importante dirigée vers les services exposés par la plateforme T-Pot.
+
+Plusieurs observations ressortent de l'expérimentation :
+
+- **Prédominance des événements Cowrie :** les interactions avec le service SSH simulé ont constitué une part importante de l'activité observée. Les sessions collectées ont notamment permis d'étudier les commandes saisies par les acteurs distants et leurs intentions apparentes.
+- **Diversité géographique :** les adresses IP sources recensées provenaient de 87 pays, illustrant la dimension internationale des tentatives de connexion observées.
+- **Activité de collecte avec Dionaea :** les 1 247 échantillons recensés ont constitué une base d'observation pour une première exploration des fichiers suspects et leur soumission à VirusTotal.
+- **Variabilité temporelle :** le volume quotidien a atteint un pic d'environ 120 000 événements, montrant que l'intensité de l'activité variait au cours de l'expérimentation.
+
+Ces résultats illustrent l'intérêt d'une plateforme de honeypots pour observer des comportements hostiles, collecter des indicateurs et se familiariser avec les outils de supervision et d'analyse de données.
+
+Il convient toutefois de rappeler que les événements collectés représentent les interactions observées sur cette infrastructure et pendant sa période d'exposition. Ils ne constituent pas une mesure exhaustive de l'ensemble des cybermenaces présentes sur Internet.
+
 
 
 ## 10. Limites techniques et difficultés rencontrées
