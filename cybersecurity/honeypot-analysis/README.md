@@ -809,3 +809,26 @@ Les illustrations pourront présenter :
 
 **Note :** toute visualisation recréée à partir des résultats connus devra être identifiée comme illustrative. Elle ne devra pas être présentée comme une capture originale de Kibana ou comme une reproduction exacte des données historiques.
 
+
+## 14. Considérations éthiques et précautions
+
+Cette expérimentation avait pour objectif l'observation et l'analyse des activités dirigées vers des services volontairement exposés dans un environnement de honeypots.
+
+Quelques précautions sont importantes dans ce type de projet :
+
+- **Périmètre d'observation :** les événements analysés correspondent aux interactions reçues par les services déployés. Ils ne permettent pas, à eux seuls, de caractériser l'ensemble des activités malveillantes sur Internet.
+- **Interprétation des événements :** une adresse IP source ne permet pas nécessairement d'identifier l'auteur réel d'une activité. Les données géographiques doivent donc être interprétées avec prudence.
+- **Manipulation des échantillons :** les fichiers collectés par Dionaea doivent être considérés comme potentiellement malveillants et manipulés dans un environnement adapté.
+- **Utilisation de VirusTotal :** la soumission d'un fichier à un service d'analyse externe peut entraîner son partage avec des partenaires ou d'autres utilisateurs du service. Cette précaution doit être prise en compte avant toute soumission.
+- **Protection de l'infrastructure :** le déploiement d'un honeypot doit rester isolé des systèmes de production et faire l'objet d'une surveillance régulière.
+
+Cette approche rappelle qu'une expérimentation en cybersécurité doit associer observation technique, interprétation prudente et maîtrise des risques.
+
+
+---
+
+## Navigation
+
+- [Retour au portfolio principal](../../README.md)
+- [Retour à la rubrique Cybersécurité](../README.md)
+
