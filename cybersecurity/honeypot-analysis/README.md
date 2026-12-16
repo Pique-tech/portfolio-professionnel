@@ -669,70 +669,46 @@ Ces pistes constituent des axes d'amélioration pour une future version du labor
 
 ## 12. Compétences techniques mobilisées
 
-Ce projet a permis de mobiliser plusieurs compétences liées au déploiement d'infrastructures de cybersécurité, à la supervision et à l'analyse de données.
+### Déploiement et administration système
+- Virtualisation avec Oracle VirtualBox.
+- Installation et administration de Debian 11.
+- Configuration réseau en mode Bridge.
+- Administration distante via SSH.
+- Mise à jour et maintenance du système Linux.
+- Déploiement et exploitation de la plateforme T-Pot 24.04.
 
-### 12.1 Administration systèmes et virtualisation
+### Cybersécurité et collecte de menaces
+- Déploiement et exploitation de honeypots.
+- Observation des tentatives d'intrusion et des activités malveillantes.
+- Analyse des sessions SSH et des commandes observées avec Cowrie.
+- Collecte et examen préliminaire d'échantillons avec Dionaea.
+- Observation des tentatives de connexion aux services ICS/SCADA simulés par Conpot.
+- Utilisation de VirusTotal pour l'analyse préliminaire des échantillons.
 
-- Installation et configuration d'un système Debian 11.
-- Administration Linux en ligne de commande.
-- Connexion et administration distante via SSH.
-- Mise à jour et maintenance du système avec APT.
-- Création et configuration d'une machine virtuelle avec VirtualBox.
-- Configuration du réseau en mode Bridged Adapter.
-- Gestion des ressources matérielles d'une machine virtuelle.
-
-**Environnement et outils :** Debian 11, VirtualBox, SSH, PowerShell, APT.
-
-### 12.2 Déploiement et exploitation de honeypots
-
-- Installation de la plateforme T-Pot 24.04.
-- Configuration du profil Standard/HIVE.
-- Déploiement et exploitation de plusieurs honeypots.
-- Observation des interactions avec les services exposés.
-- Analyse des sessions SSH et des commandes enregistrées par Cowrie.
-- Observation des échantillons collectés par Dionaea.
-- Observation des tentatives de connexion visant les services industriels simulés par Conpot.
-
-**Technologies :** T-Pot, Cowrie, Dionaea, Conpot.
-
-### 12.3 Supervision et analyse des événements
-
-- Utilisation d'Elasticsearch pour la centralisation et l'indexation des données.
-- Exploitation des tableaux de bord prédéfinis de Kibana.
-- Exploration des événements et des adresses IP sources.
-- Observation des activités par service et par période.
+### Supervision et analyse des événements
+- Centralisation des événements avec Elasticsearch.
+- Exploration et visualisation avec Kibana.
 - Exportation des données pour une analyse complémentaire.
 
-**Technologies :** Elasticsearch, Kibana.
+### Analyse et visualisation avec Python
+- Exploration et manipulation de données avec Pandas.
+- Visualisation statistique avec Matplotlib et Seaborn.
+- Représentation géographique avec Folium.
 
-### 12.4 Analyse de données avec Python
+### Environnement technique
 
-- Importation et exploration de données exportées au format CSV.
-- Manipulation de données avec Pandas.
-- Production de visualisations statistiques avec Matplotlib et Seaborn.
-- Analyse temporelle des volumes d'événements.
-- Représentation cartographique des origines géographiques des adresses IP avec Folium.
-
-**Technologies et bibliothèques :** Python, Pandas, Matplotlib, Seaborn, Folium.
-
-### 12.5 Analyse préliminaire de fichiers suspects
-
-- Collecte d'échantillons par le honeypot Dionaea.
-- Soumission de fichiers à VirusTotal.
-- Consultation des résultats de détection antivirus.
-- Observation des classifications et indicateurs fournis par les moteurs d'analyse.
-
-**Outil :** VirusTotal.
-
-Cette activité correspond à une première exploration des échantillons. Elle ne constitue pas une analyse approfondie par rétro-ingénierie ou désassemblage.
-
-### 12.6 Compétences transversales
-
-- Exploitation d'un environnement expérimental de cybersécurité.
-- Analyse et interprétation de données techniques.
-- Documentation des observations.
-- Identification des limites d'une expérimentation.
-- Compréhension des interactions entre services exposés et sources externes.
+| Domaine | Technologies |
+|---|---|
+| Virtualisation | Oracle VirtualBox |
+| Système | Debian 11 |
+| Plateforme | T-Pot 24.04 |
+| Honeypots | Cowrie, Dionaea, Conpot |
+| Centralisation | Elasticsearch |
+| Supervision | Kibana |
+| Analyse | Python, Pandas |
+| Visualisation | Matplotlib, Seaborn, Folium |
+| Analyse de fichiers | VirusTotal |
+| Administration distante | SSH |
 
 
 
